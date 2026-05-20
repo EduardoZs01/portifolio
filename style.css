@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Ewert&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Science+Gothic:wght@100..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    background-color:#e0aaff ;
+}
+header{
+     
+    background-color:#7b2cbf ;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    display: flex;
+    text-align: left ;
+    height: 140px;
+    color: aliceblue;
+ }
+nav{
+    text-align:right;
+}
+a{
+    color: aliceblue;
+}
+#meunome{
+    font-family: "Ewert", serif;
+        font-weight: 400;
+        font-style: normal;
+}
+.item{
+    background-color: #e0aaff;
+    border-radius: 30px;
+    margin: 10px;
+    padding: 15px;
+}
+/*#e0aaff
+#30175a
+#7b2cbf
+*/ 
+p{
+    
+        font-family: "Quantico", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      
+      
+      
+        font-family: "Quantico", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+      
+      
+      
+        font-family: "Quantico", sans-serif;
+        font-weight: 400;
+        font-style: italic;
+      
+      
+     
+        font-family: "Quantico", sans-serif;
+        font-weight: 700;
+        font-style: italic;
+      
+        text-align: center;
+}
+
+.explicação{
+    display: flex;
+    justify-content: center;
+}
+.banner_img img{
+    height: 310px;
+    border-radius: 370px;
+    width: 310px;
+    object-fit: cover   ;
+}
+
+.contato{
+    
+    width: 200px;
+    height: 30px;
+    padding: 20px;
+    background-color: #7b2cbf;
+    border-radius: 30px;
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "wdth" 100,
+        "CTRS" 0;
+}
+
+.h1-sobre{
+    background-color: #7b2cbf;
+    width: 220px;
+    border-radius: 11px;
+    text-align: center;
+}
+
+.h1-posicao{
+    margin-left: 200px;
+}
+
+.h1-habili{
+    background-color: #7b2cbf;
+    width: 240px;
+    border-radius: 11px;
+    text-align: center;
+    margin-top: 60px;
+}
+.h1-dade{
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+.habilidades_minhas{
+    width: 100px;
+    height: 100px;
+    display: inline-flex;
+    justify-content: center;
+    margin-top: 70px;
+    margin-left: 75px;
+    
+}
+
+.projetos{
+    
+}
